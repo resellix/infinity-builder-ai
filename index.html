@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Infinity Builder AI — أنشئ موقع عملك في دقائق</title>
+  <meta name="description" content="منشئ صفحات أعمال ذكي للمقاهي والمطاعم والخدمات المحلية.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="mark">∞</span> Infinity Builder <b>AI</b></a>
+    <nav><a href="#builder">المنشئ</a><a href="#features">المزايا</a><a href="#pricing">الأسعار</a></nav>
+    <a class="button small" href="#builder">ابدأ مجانًا</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">للمقاهي والمطاعم والخدمات المحلية</p>
+      <h1>حوّل فكرة عملك إلى صفحة تبيع عنك</h1>
+      <p class="lead">أدخل بيانات نشاطك، وسيجهز لك Infinity Builder صفحة عربية أو إنجليزية جاهزة للمعاينة والتنزيل، مع زر واتساب وعرض واضح.</p>
+      <div class="hero-actions"><a class="button" href="#builder">أنشئ صفحتي</a><a class="button ghost" href="#features">شاهد المزايا</a></div>
+    </section>
+
+    <section id="builder" class="builder">
+      <form id="site-form" class="panel">
+        <h2>بيانات النشاط</h2>
+        <label>اسم النشاط<input name="business" required maxlength="60" value="مقهى النور"></label>
+        <label>نوع النشاط
+          <select name="type"><option>مقهى</option><option>مطعم</option><option>صالون</option><option>متجر</option><option>خدمة محلية</option></select>
+        </label>
+        <label>المدينة<input name="city" required maxlength="40" value="الدوحة"></label>
+        <label>العرض الرئيسي<input name="offer" required maxlength="90" value="قهوة مختصة وحلويات طازجة كل يوم"></label>
+        <label>رقم واتساب<input name="phone" inputmode="tel" placeholder="974xxxxxxxx" value="97477423411"></label>
+        <label>لون الهوية<input name="color" type="color" value="#7c4a21"></label>
+        <label>لغة الصفحة<select name="language"><option value="ar">العربية</option><option value="en">English</option></select></label>
+        <button class="button wide" type="submit">تحديث المعاينة</button>
+      </form>
+
+      <div class="panel preview-wrap">
+        <div class="preview-head"><h2>المعاينة المباشرة</h2><span id="status">جاهز</span></div>
+        <iframe id="preview" title="معاينة الصفحة المنشأة"></iframe>
+        <div class="actions">
+          <button id="download" class="button" type="button">تنزيل HTML</button>
+          <button id="copy" class="button ghost" type="button">نسخ الكود</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <article><h3>بدون برمجة</h3><p>نموذج بسيط يحوّل بيانات النشاط إلى صفحة متجاوبة مع الهاتف.</p></article>
+      <article><h3>عربي وإنجليزي</h3><p>اتجاه ونصوص مناسبة للسوق المحلي والعملاء الدوليين.</p></article>
+      <article><h3>جاهز للبيع</h3><p>عرض واضح وزر واتساب مباشر بدل صفحة تعريفية لا تحقق طلبات.</p></article>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <h2>ابدأ مجانًا، وادفع عندما تحتاج النشر والدعم</h2>
+      <div class="plans">
+        <article><h3>مجاني</h3><strong>0</strong><p>معاينة وتنزيل صفحة واحدة</p></article>
+        <article class="featured"><h3>الأعمال</h3><strong>قريبًا</strong><p>نطاق، استضافة، تحليلات وتعديلات</p></article>
+        <article><h3>وكالة</h3><strong>قريبًا</strong><p>صفحات متعددة للعملاء وإدارة مركزية</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>Infinity Builder AI — ابنِ، انشر، وبع.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
